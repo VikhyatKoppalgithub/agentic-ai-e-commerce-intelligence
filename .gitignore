@@ -1,0 +1,81 @@
+
+# Virtual environment
+.venv/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+kaggle.json
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets
+data/raw/
+data/processed/
+data/aggregated/
+*.csv
+*.parquet
+*.zip
+
+# Trained models
+models/
+*.pkl
+*.joblib
+
+# macOS system files
+.DS_Store
+
+# Application secrets
+.streamlit/secrets.toml
+
+
+# Additional project security rules
+venv/
+*.pem
+*.key
+data/temp/
+data/rejected/
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.log
+
+# MODULE 9 - PRIVATE ARTIFACT PROTECTION
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Python and OS-generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Historical notebooks and private project artifacts
+/data/
+/reports/
+/config/
+/notebooks/
+/models/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

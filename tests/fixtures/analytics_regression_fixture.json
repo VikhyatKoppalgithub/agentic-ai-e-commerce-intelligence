@@ -1,0 +1,212 @@
+{
+  "dataset_period": {
+    "start": "2019-10-01",
+    "end": "2019-11-30"
+  },
+  "description": "Sanitized historical aggregate evidence for offline numerical regression tests.",
+  "query_rows": {
+    "get_daily_sales": [
+      {
+        "event_date": "2019-11-29",
+        "purchase_events": 32107
+      }
+    ],
+    "get_price_performance": [
+      {
+        "price_band": "HIGH_END",
+        "eligible_purchase_value": "150870855.47"
+      },
+      {
+        "price_band": "MID_RANGE",
+        "eligible_purchase_value": "138954255.23"
+      },
+      {
+        "price_band": "PREMIUM",
+        "eligible_purchase_value": "126526966.54"
+      },
+      {
+        "price_band": "AFFORDABLE",
+        "eligible_purchase_value": "80636957.64"
+      },
+      {
+        "price_band": "BUDGET",
+        "eligible_purchase_value": "8163357.89"
+      },
+      {
+        "price_band": "ZERO_PRICE",
+        "eligible_purchase_value": "0.00"
+      }
+    ],
+    "get_rfm_segments": [
+      {
+        "rfm_segment": "Champions",
+        "monetary_value": "126700566.76"
+      },
+      {
+        "rfm_segment": "High-value purchasers",
+        "monetary_value": "110301241.62"
+      },
+      {
+        "rfm_segment": "Loyal purchasers",
+        "monetary_value": "81966064.70"
+      },
+      {
+        "rfm_segment": "At-risk repeat purchasers",
+        "monetary_value": "64095999.07"
+      },
+      {
+        "rfm_segment": "Other purchasers",
+        "monetary_value": "56543784.37"
+      },
+      {
+        "rfm_segment": "Potentially inactive",
+        "monetary_value": "35510832.85"
+      },
+      {
+        "rfm_segment": "Recent single-day purchasers",
+        "monetary_value": "30033903.40"
+      }
+    ],
+    "get_customer_retention": [
+      {
+        "cohort_month": "2019-10",
+        "months_since_first_observed_purchase": 0,
+        "cohort_size": 347118,
+        "active_customers": 347118,
+        "retention_pct": "100.00",
+        "observed": true
+      },
+      {
+        "cohort_month": "2019-10",
+        "months_since_first_observed_purchase": 1,
+        "cohort_size": 347118,
+        "active_customers": 91286,
+        "retention_pct": "26.30",
+        "observed": true
+      },
+      {
+        "cohort_month": "2019-11",
+        "months_since_first_observed_purchase": 0,
+        "cohort_size": 350352,
+        "active_customers": 350352,
+        "retention_pct": "100.00",
+        "observed": true
+      },
+      {
+        "cohort_month": "2019-11",
+        "months_since_first_observed_purchase": 1,
+        "cohort_size": 350352,
+        "active_customers": null,
+        "retention_pct": null,
+        "observed": false
+      }
+    ],
+    "get_business_kpis": [
+      {
+        "analysis_area": "black_friday",
+        "metric": "purchase_value",
+        "metric_value": "9635318.38"
+      },
+      {
+        "analysis_area": "black_friday",
+        "metric": "purchase_value_change_pct",
+        "metric_value": "77.75"
+      },
+      {
+        "analysis_area": "brand",
+        "metric": "top_brand_value_share_pct",
+        "metric_value": "47.26"
+      },
+      {
+        "analysis_area": "cart",
+        "metric": "abandonment_rate_pct",
+        "metric_value": "59.41"
+      },
+      {
+        "analysis_area": "category",
+        "metric": "top_category_value_share_pct",
+        "metric_value": "75.56"
+      },
+      {
+        "analysis_area": "customer",
+        "metric": "multi_day_purchasers",
+        "metric_value": "209188.00"
+      },
+      {
+        "analysis_area": "executive",
+        "metric": "eligible_purchase_value",
+        "metric_value": "505152392.77"
+      },
+      {
+        "analysis_area": "executive",
+        "metric": "eligible_unique_users",
+        "metric_value": "5316649.00"
+      },
+      {
+        "analysis_area": "executive",
+        "metric": "purchase_events",
+        "metric_value": "1659788.00"
+      },
+      {
+        "analysis_area": "executive",
+        "metric": "purchasing_users",
+        "metric_value": "697470.00"
+      },
+      {
+        "analysis_area": "executive",
+        "metric": "total_events",
+        "metric_value": "109950743.00"
+      },
+      {
+        "analysis_area": "funnel",
+        "metric": "eligible_sessions",
+        "metric_value": "23017590.00"
+      },
+      {
+        "analysis_area": "funnel",
+        "metric": "ordered_funnel_completion_pct",
+        "metric_value": "4.04"
+      },
+      {
+        "analysis_area": "pricing",
+        "metric": "premium_purchase_value",
+        "metric_value": "126526966.54"
+      },
+      {
+        "analysis_area": "pricing",
+        "metric": "premium_value_share_pct",
+        "metric_value": "25.05"
+      },
+      {
+        "analysis_area": "product",
+        "metric": "top_100_purchase_value_share_pct",
+        "metric_value": "59.13"
+      },
+      {
+        "analysis_area": "retention",
+        "metric": "october_retention_pct",
+        "metric_value": "26.30"
+      },
+      {
+        "analysis_area": "retention",
+        "metric": "returning_buyers",
+        "metric_value": "91286.00"
+      },
+      {
+        "analysis_area": "rfm",
+        "metric": "purchasing_users",
+        "metric_value": "697470.00"
+      },
+      {
+        "analysis_area": "sales",
+        "metric": "november_purchase_value",
+        "metric_value": "275194890.50"
+      },
+      {
+        "analysis_area": "sales",
+        "metric": "october_purchase_value",
+        "metric_value": "229957502.27"
+      }
+    ]
+  }
+}
